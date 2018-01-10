@@ -18,7 +18,7 @@ The players turn clockwise. The player who rolls the highest number starts. In h
 
 **26: dice field:** If you landed here with a "3" or a "6", you may roll again.
 
-**31: well:** You can only move further, when you roll a "6".
+**31: well:** You can only move further, if you roll a "6".
 
 **39: stairway:** You clumsy podophyllum! You fell down the stairway and have to go back to field 33.
 
@@ -30,7 +30,7 @@ The players turn clockwise. The player who rolls the highest number starts. In h
 
 **63: sunrise:** Congratulations! You've made it. You've got a real goose life behind you - with all its ups and downs. If you landed here first you won the game.
 
-**goosefields:** If you land on one of these, your meeple can move for the amound you rolled once again.
+**goosefields:** If you land on one of these, your meeple can move for the amount you rolled once again.
 
 ## End of the game
 The game ends, if one player reaches or overshoots the field 63. The player has won.
